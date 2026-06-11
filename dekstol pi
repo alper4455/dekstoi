@@ -1,0 +1,108 @@
+# dekstoifeat: initialize cv analyzer project
+chore: setup project structure
+chore: configure development environment
+docs: add project overview and roadmap
+
+feat: implement pdf resume parser
+feat: extract text from uploaded resumes
+feat: add support for docx resume files
+feat: normalize extracted text
+fix: handle corrupted pdf documents
+
+feat: implement candidate profile generator
+feat: extract personal information from resumes
+feat: identify education history
+feat: identify work experience sections
+feat: detect technical skills from resume content
+
+feat: create skill taxonomy database
+feat: classify skills by category
+feat: add programming language recognition
+feat: add framework and library recognition
+feat: add cloud technology recognition
+
+feat: implement keyword matching engine
+feat: calculate resume relevance score
+feat: add weighted skill scoring algorithm
+refactor: improve scoring performance
+
+feat: create job description parser
+feat: extract required qualifications
+feat: extract preferred qualifications
+feat: identify mandatory skills
+feat: identify experience requirements
+
+feat: implement resume to job matching engine
+feat: generate compatibility percentage
+feat: provide missing skill recommendations
+feat: generate candidate strengths summary
+
+feat: integrate natural language processing pipeline
+feat: implement entity recognition module
+feat: improve skill extraction accuracy
+refactor: optimize text preprocessing workflow
+
+feat: add ai-generated resume feedback
+feat: generate resume improvement suggestions
+feat: detect weak resume sections
+feat: suggest stronger action verbs
+
+feat: create application dashboard
+feat: add resume upload interface
+feat: add drag and drop support
+feat: implement candidate report view
+style: improve dashboard responsiveness
+
+feat: implement authentication system
+feat: add user registration flow
+feat: add secure login functionality
+feat: implement password reset workflow
+fix: improve session handling
+
+feat: create analytics module
+feat: add resume score distribution charts
+feat: add candidate performance metrics
+feat: implement trend analysis dashboard
+
+feat: add export report functionality
+feat: generate downloadable pdf reports
+feat: export candidate summaries
+fix: resolve report formatting issues
+
+feat: implement recommendation engine
+feat: suggest relevant job opportunities
+feat: recommend missing certifications
+feat: recommend learning resources
+
+feat: add multilingual resume support
+feat: support english resumes
+feat: support turkish resumes
+feat: support german resumes
+
+test: add parser unit tests
+test: add matching engine tests
+test: add authentication tests
+test: add analytics module tests
+test: increase overall test coverage
+
+fix: improve parser reliability
+fix: resolve matching accuracy issues
+fix: optimize database queries
+refactor: simplify service architecture
+
+feat: implement admin management panel
+feat: add user management tools
+feat: add activity monitoring features
+feat: add audit logging support
+
+docs: add installation guide
+docs: add deployment instructions
+docs: add api documentation
+docs: add contribution guidelines
+
+chore: update dependencies
+chore: improve project configuration
+refactor: final codebase cleanup
+
+release: prepare version 1.0.0
+release: publish stable release
